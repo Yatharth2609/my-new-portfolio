@@ -283,7 +283,7 @@ export const testimonialsConfig: TestimonialsConfig = {
       name: "800+ DSA Problems",
       title: "LeetCode & GeeksForGeeks",
       quote:
-        "Solved 550+ Data Structures and Algorithms problems, demonstrating strong problem-solving skills.",
+        "Solved 800+ Data Structures and Algorithms problems, demonstrating strong problem-solving skills.",
       image: "/dsa.jfif",
     },
   ],
