@@ -73,12 +73,12 @@ export const heroConfig: HeroConfig = {
   socialLinks: [
     {
       name: "LinkedIn",
-      url: "https://linkedin.com/in/yatharth-mishra",
+      url: "https://linkedin.com/in/yatharth-mishra2609",
       icon: "Linkedin",
     },
     {
       name: "GitHub",
-      url: "https://github.com/yatharthmishra",
+      url: "https://github.com/Yatharth2609",
       icon: "Github",
     },
     {
