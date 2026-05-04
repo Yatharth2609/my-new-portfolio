@@ -15,20 +15,13 @@ import { Experience } from "./sections/Experience";
 import { Blog } from "./sections/Blog";
 import { Contact } from "./sections/Contact";
 import { Footer } from "./sections/Footer";
-import { siteConfig } from "./config";
 
 gsap.registerPlugin(ScrollTrigger);
 
 function App() {
   useEffect(() => {
-    if (siteConfig.title) {
-      document.title = siteConfig.title;
-    }
-    if (siteConfig.language) {
-      document.documentElement.lang = siteConfig.language;
-    }
-
     // Refresh ScrollTrigger after initial render
+    // Note: title and lang are set statically in index.html for SEO crawlers
     const timer = setTimeout(() => {
       ScrollTrigger.refresh();
     }, 100);
@@ -56,7 +49,7 @@ function App() {
       <Navigation />
 
       {/* Main content */}
-      <main>
+      <main aria-label="Yatharth Mishra Portfolio">
         <Hero />
         <About />
         <Experience />

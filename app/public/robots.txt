@@ -1,0 +1,12 @@
+# robots.txt — yatharthmishra.dev
+# Generated for SEO optimization
+
+User-agent: *
+Allow: /
+
+# Block crawling of source maps and dev artifacts
+Disallow: /src/
+Disallow: /*.map$
+
+# Sitemap location
+Sitemap: https://yatharthmishra.dev/sitemap.xml

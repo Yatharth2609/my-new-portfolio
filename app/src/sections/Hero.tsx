@@ -117,6 +117,7 @@ export function Hero() {
     <section
       ref={sectionRef}
       id="hero"
+      aria-label="Hero — Yatharth Mishra, Full Stack & Cloud Engineer"
       className="relative min-h-screen w-full overflow-hidden bg-black flex items-center justify-center"
     >
       {/* Background gradient */}

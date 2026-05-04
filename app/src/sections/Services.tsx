@@ -73,12 +73,14 @@ export function Services() {
     <section
       ref={sectionRef}
       id="skills"
+      aria-labelledby="skills-heading"
       className="relative py-20 sm:py-28 lg:py-32 px-6 sm:px-8 lg:px-12 bg-black overflow-hidden"
     >
       {/* Header */}
       <div className="max-w-7xl mx-auto mb-12 sm:mb-16">
         <h2
           ref={titleRef}
+          id="skills-heading"
           className="text-3xl sm:text-4xl lg:text-5xl text-white font-semibold mb-4"
         >
           {servicesConfig.title}
@@ -109,8 +111,10 @@ export function Services() {
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <img
                     src={service.image}
-                    alt={service.title}
+                    alt={`${service.title} — Technical expertise by Yatharth Mishra`}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    loading="lazy"
+                    decoding="async"
                   />
                   {/* Overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent" />

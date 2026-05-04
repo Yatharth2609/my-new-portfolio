@@ -155,6 +155,7 @@ export function Contact() {
     <section
       ref={sectionRef}
       id="contact"
+      aria-labelledby="contact-heading"
       className="relative py-20 sm:py-28 lg:py-32 px-6 sm:px-8 lg:px-12 bg-black overflow-hidden"
     >
       <div className="max-w-7xl mx-auto">
@@ -168,6 +169,7 @@ export function Contact() {
             {/* Title */}
             <h2
               ref={titleRef}
+              id="contact-heading"
               className="text-3xl sm:text-4xl lg:text-5xl text-white font-semibold mb-4"
             >
               {contactConfig.title}
@@ -321,8 +323,10 @@ export function Contact() {
           >
             <img
               src={contactConfig.image}
-              alt="Contact"
+              alt="Get in touch with Yatharth Mishra — Full Stack & Cloud Engineer"
               className="w-full h-full object-cover"
+              loading="lazy"
+              decoding="async"
             />
             {/* Overlay gradient */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />

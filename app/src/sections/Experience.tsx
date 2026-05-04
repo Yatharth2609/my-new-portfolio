@@ -99,12 +99,14 @@ export function Experience() {
     <section
       ref={sectionRef}
       id="experience"
+      aria-labelledby="experience-heading"
       className="relative py-20 sm:py-28 lg:py-32 px-6 sm:px-8 lg:px-12 bg-black overflow-hidden"
     >
       {/* Header */}
       <div className="max-w-7xl mx-auto mb-12 sm:mb-16 text-center">
         <h2
           ref={titleRef}
+          id="experience-heading"
           className="text-3xl sm:text-4xl lg:text-5xl text-white font-semibold mb-4"
         >
           {experienceConfig.title}

@@ -1,0 +1,34 @@
+{
+  "name": "Yatharth Mishra | Full Stack & Cloud Engineer",
+  "short_name": "Yatharth Mishra",
+  "description": "Portfolio of Yatharth Mishra — Full Stack & Cloud Engineer specializing in GenAI systems, cloud infrastructure, and full-stack development.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ea0000",
+  "orientation": "portrait-primary",
+  "lang": "en-US",
+  "categories": ["portfolio", "technology", "software engineering"],
+  "icons": [
+    {
+      "src": "/profile_pic.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/profile_pic.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "label": "Yatharth Mishra Portfolio Hero"
+    }
+  ]
+}

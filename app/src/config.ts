@@ -1,5 +1,48 @@
 // ============================================================================
-// Site Configuration
+// SEO Configuration — Single source of truth for all SEO-related data
+// ============================================================================
+
+export interface SeoConfig {
+  canonicalUrl: string;
+  ogImage: string;
+  twitterHandle: string;
+  keywords: string[];
+  title: string;
+  description: string;
+}
+
+export const seoConfig: SeoConfig = {
+  canonicalUrl: "https://yatharthmishra.dev/",
+  ogImage: "https://yatharthmishra.dev/og-image.png",
+  twitterHandle: "@yatharth2609",
+  title: "Yatharth Mishra | Full Stack & Cloud Engineer | GenAI Specialist",
+  description:
+    "Software Engineer at Capgemini specializing in GenAI systems (LangChain, LangGraph), cloud infrastructure (AWS, Azure, GCP), and full-stack development. AWS & Azure certified. Reduced agent latency by 85% and deployment effort by 90%.",
+  keywords: [
+    "Yatharth Mishra",
+    "portfolio",
+    "software engineer",
+    "GenAI engineer",
+    "LangChain developer",
+    "LangGraph",
+    "full stack developer",
+    "cloud engineer",
+    "AWS certified",
+    "Azure certified",
+    "GCP",
+    "FastAPI",
+    "React developer",
+    "Python engineer",
+    "Capgemini",
+    "AI engineer India",
+    "multi-agent AI",
+    "RAG system",
+    "DevOps engineer",
+  ],
+};
+
+// ============================================================================
+// Site Configuration (legacy — kept for backward compatibility)
 // ============================================================================
 
 export interface SiteConfig {
@@ -9,9 +52,8 @@ export interface SiteConfig {
 }
 
 export const siteConfig: SiteConfig = {
-  title: "Yatharth Mishra | Full Stack & Cloud Engineer",
-  description:
-    "Full Stack & Cloud Engineer specializing in GenAI systems, cloud infrastructure, CI/CD automation, and production deployments.",
+  title: seoConfig.title,
+  description: seoConfig.description,
   language: "en",
 };
 

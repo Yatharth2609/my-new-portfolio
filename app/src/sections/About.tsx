@@ -145,6 +145,7 @@ export function About() {
     <section
       ref={sectionRef}
       id="about"
+      aria-labelledby="about-heading"
       className="relative py-20 sm:py-28 lg:py-32 px-6 sm:px-8 lg:px-12 overflow-hidden bg-black"
     >
       <div className="relative z-10 max-w-7xl mx-auto">
@@ -163,6 +164,8 @@ export function About() {
                   src={aboutConfig.image1}
                   alt={aboutConfig.image1Alt}
                   className="w-full h-full object-cover"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
 
@@ -176,6 +179,8 @@ export function About() {
                   src={aboutConfig.image2}
                   alt={aboutConfig.image2Alt}
                   className="w-full h-full object-cover"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
             </div>
@@ -186,6 +191,7 @@ export function About() {
             {/* Section title */}
             <h2
               ref={titleRef}
+              id="about-heading"
               className="text-2xl sm:text-3xl lg:text-4xl text-white font-medium leading-snug mb-6"
             >
               <span className="title-line block">
@@ -223,6 +229,8 @@ export function About() {
                   src={aboutConfig.authorImage}
                   alt={aboutConfig.authorName}
                   className="w-full h-full object-cover"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
 

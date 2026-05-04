@@ -73,12 +73,14 @@ export function Works() {
     <section
       ref={sectionRef}
       id="projects"
+      aria-labelledby="projects-heading"
       className="relative py-20 sm:py-28 lg:py-32 px-6 sm:px-8 lg:px-12 bg-black overflow-hidden"
     >
       {/* Header */}
       <div className="max-w-7xl mx-auto mb-12 sm:mb-16">
         <h2
           ref={titleRef}
+          id="projects-heading"
           className="text-3xl sm:text-4xl lg:text-5xl text-white font-semibold mb-4"
         >
           {worksConfig.title}
@@ -110,8 +112,10 @@ export function Works() {
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
                     src={project.image}
-                    alt={project.title}
+                    alt={`${project.title} — ${project.category} project by Yatharth Mishra`}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
                   />
                   {/* Overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500" />
